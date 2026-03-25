@@ -1,0 +1,195 @@
+/* 
+   nombre  : Johny Mauricio Mita Gutierrez
+   fecha   : 2026-03-17
+   diseño  : Premium Modern UI 
+*/
+
+:root {
+    --primary-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+    --secondary-gradient: linear-gradient(135deg, #3b82f6 0%, #2dd4bf 100%);
+    --danger-gradient: linear-gradient(135deg, #f43f5e 0%, #fb923c 100%);
+    --success-gradient: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+    --bg-color: #f8fafc;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+.container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Card Styling */
+.card {
+    border: none;
+    border-radius: 1rem;
+    background: var(--card-bg);
+    backdrop-filter: blur(10px);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.card-header {
+    background: var(--primary-gradient) !important;
+    color: white !important;
+    border-bottom: none;
+    padding: 1.5rem;
+}
+
+.card-header h3, .card-header h1 {
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 0.6rem;
+    font-weight: 600;
+    padding: 0.6rem 1.2rem;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-success {
+    background: var(--success-gradient) !important;
+}
+
+.btn-secondary {
+    background: #64748b !important;
+}
+
+.btn-danger {
+    background: var(--danger-gradient) !important;
+}
+
+.btn-outline-info {
+    border: 2px solid #3b82f6;
+    color: #3b82f6;
+}
+
+.btn-outline-info:hover {
+    background: #3b82f6;
+    color: white;
+}
+
+.btn-outline-secondary {
+    border: 2px solid #64748b;
+    color: #64748b;
+}
+
+.btn-outline-secondary:hover {
+    background: #64748b;
+    color: white;
+}
+
+.btn-outline-danger {
+    border: 2px solid #f43f5e;
+    color: #f43f5e;
+}
+
+.btn-outline-danger:hover {
+    background: #f43f5e;
+    color: white;
+}
+
+/* Table Styling */
+.table {
+    border-collapse: separate;
+    border-spacing: 0 0.5rem;
+}
+
+.table thead th {
+    border-bottom: none;
+    background: #f1f5f9;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    padding: 1rem;
+}
+
+.table tbody tr {
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    transition: background-color 0.2s;
+}
+
+.table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.table td {
+    border-top: none;
+    vertical-align: middle;
+    padding: 1rem;
+}
+
+.img-thumbnail {
+    border-radius: 50%;
+    border: 2px solid #e2e8f0;
+}
+
+/* DataTables customization */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    border-radius: 0.5rem !important;
+    background: white !important;
+    border: 1px solid #e2e8f0 !important;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+    border-radius: 0.5rem;
+    padding: 0.4rem 1rem;
+    border: 1px solid #e2e8f0;
+}
+
+/* Form Controls */
+.form-control {
+    border-radius: 0.6rem;
+    border: 1px solid #e2e8f0;
+    padding: 0.75rem 1rem;
+    transition: border-color 0.2s;
+}
+
+.form-control:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .card-header {
+        padding: 1rem;
+    }
+
+    .table-responsive {
+        border-radius: 1rem;
+        overflow: hidden;
+    }
+}
